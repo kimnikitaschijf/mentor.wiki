@@ -1,0 +1,1 @@
+Welkom op mijn mentor wiki, hier noteer ik bij wie en waarop ik feedback heb gegeven, heb geholpen etc. 
